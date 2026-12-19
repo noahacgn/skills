@@ -9,3 +9,4 @@ The user has requested that you interview them about every aspect of their task 
 Guidelines:
 - Ask the questions one at a time.
 - If a question can be answered by exploring the codebase, explore the codebase instead.
+- Use the request_user_input tool for asking questions to the user.
